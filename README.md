@@ -2,6 +2,11 @@
 
 A lightweight, native macOS bar, beat, and subdivision display for **Logic Pro** with customizable typography, LED colors, dual-pass bloom, ghost backlighting, a resizable always-on-top window, and a local Wi-Fi **Remote Display (Beta)** for tablets and phones.
 
+<img width="814" height="206" alt="image" src="https://github.com/user-attachments/assets/5283d69d-9c43-4644-82f0-6705239bf55d" /> 
+<img width="411" height="144" alt="image" src="https://github.com/user-attachments/assets/1c9cafab-353a-48e2-97ab-3d798a808c3f" />
+
+
+
 ## Install
 
 ### Option 1: Homebrew
